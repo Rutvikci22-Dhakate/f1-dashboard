@@ -1,0 +1,80 @@
+[
+  {
+    "season": 2024,
+    "round": 1,
+    "sessionType": "race",
+    "circuit": "Bahrain International Circuit",
+    "country": "Bahrain",
+    "date": "2024-03-02",
+    "time": "15:00",
+    "driver": "Max Verstappen",
+    "position": 1,
+    "lapTime": "1:31.447",
+    "points": 25
+  },
+  {
+    "season": 2024,
+    "round": 1,
+    "sessionType": "race",
+    "circuit": "Bahrain International Circuit",
+    "country": "Bahrain",
+    "date": "2024-03-02",
+    "time": "15:00",
+    "driver": "Sergio Perez",
+    "position": 2,
+    "lapTime": "1:31.968",
+    "points": 18
+  },
+  {
+    "season": 2024,
+    "round": 1,
+    "sessionType": "race",
+    "circuit": "Bahrain International Circuit",
+    "country": "Bahrain",
+    "date": "2024-03-02",
+    "time": "15:00",
+    "driver": "Carlos Sainz",
+    "position": 3,
+    "lapTime": "1:32.150",
+    "points": 15
+  },
+  {
+    "season": 2024,
+    "round": 1,
+    "sessionType": "qualifying",
+    "circuit": "Bahrain International Circuit",
+    "country": "Bahrain",
+    "date": "2024-03-01",
+    "time": "16:00",
+    "driver": "Max Verstappen",
+    "position": 1,
+    "lapTime": "1:29.179",
+    "points": 0
+  },
+  {
+    "season": 2024,
+    "round": 1,
+    "sessionType": "qualifying",
+    "circuit": "Bahrain International Circuit",
+    "country": "Bahrain",
+    "date": "2024-03-01",
+    "time": "16:00",
+    "driver": "Charles Leclerc",
+    "position": 2,
+    "lapTime": "1:29.734",
+    "points": 0
+  },
+  {
+    "season": 2024,
+    "round": 1,
+    "sessionType": "practice1",
+    "circuit": "Bahrain International Circuit",
+    "country": "Bahrain",
+    "date": "2024-03-01",
+    "time": "12:30",
+    "driver": "Lando Norris",
+    "position": 1,
+    "lapTime": "1:30.518",
+    "points": 0
+  }
+]
